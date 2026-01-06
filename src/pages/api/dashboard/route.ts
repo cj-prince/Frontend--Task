@@ -1,6 +1,6 @@
-import { NextResponse } from 'next/server';
+import type { NextApiRequest, NextApiResponse } from 'next';
 
-export async function GET() {
+export default function handler(req: NextApiRequest, res: NextApiResponse) {
   const data = {
     sections: [
       { id: 1, title: "Section 1", header: "Excepteur sint occaecat cupidatat non proident", content: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
@@ -16,5 +16,6 @@ export async function GET() {
       { label: "Sentiments", value: "88%", trend: "+2.4%" }
     ]
   };
-  return NextResponse.json(data);
+
+  res.status(200).json(data);
 }
