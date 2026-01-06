@@ -1,9 +1,11 @@
 import Layout from "@/components/layouts";
+import Dashboard from "@/components/dashboard";
 
 export default function Streams() {
   return (
     <Layout>
-      <h1>Streams</h1>
+      <Dashboard />
+      {/* <h1>Streams</h1> */}
     </Layout>
   );
 }
