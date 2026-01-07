@@ -27,9 +27,9 @@ export default function Index() {
       <AppTopBar />
       <div className="h-px bg-border-light" />
 
-      <div className="flex justify-center md:justify-start">
+      <div className="flex justify-center md:justify-start font-bricolage">
         <div className="max-w-[972px] px-8 md:px-50 pt-8 w-full">
-          <h1 className="font-display font-semibold text-[57px] leading-[64px] tracking-[-0.25px]">
+          <h1 className="font-semibold text-[57px] leading-[64px] tracking-[-0.25px]" >
             <span className="bg-gradient-to-r from-[var(--gradient-ask-start)] to-[var(--gradient-ask-end)] bg-clip-text text-transparent">
               Ask Stream
             </span>
