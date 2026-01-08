@@ -11,53 +11,56 @@ function StackedSectionCard({
   description?: string;
 }) {
   return (
-    <div className="p-8 h-full flex flex-col justify-end min-h-[320px]">
-      <div className="relative w-full h-fit">
-        <button
-          type="button"
+    <div className="p-8 h-full flex flex-col justify-end min-h-80">
+      <div className="relative w-full h-fit group ">
+        <div
           aria-label={title ?? subtitle ?? 'Stacked section card'}
-          className="group w-full text-left relative z-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+          className="w-full text-left relative z-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 group-hover:rotate-90 group-hover:w-[370px] group-hover:ml-9"
         >
           <div
-            className="absolute inset-0 w-[95%] rounded-2xl border border-black/5 transition-all duration-500 ease-out transform-gpu 
+            className="absolute inset-0 rounded-2xl border border-black/5 transition-all duration-500 ease-out transform-gpu 
                        rotate-[9deg] -translate-y-10 scale-[0.90] origin-bottom
-                       group-hover:rotate-[10deg] group-hover:-translate-y-12 group-hover:translate-x-4"
+                       group-hover:origin-bottom group-hover:w-full group-hover:h-auto group-hover:-translate-y-14 group-hover:mb-64"
             style={{ backgroundColor: '#50566b' }}
           />
 
           <div
-            className="absolute w-[95%] inset-0 rounded-2xl border border-border-light transition-all duration-500 ease-out transform-gpu 
-                       rotate-[6deg] -translate-y-7 scale-[0.94] origin-bottom
-                       group-hover:rotate-[7deg] group-hover:-translate-y-9 group-hover:translate-x-2"
+            className="absolute inset-0 rounded-2xl border border-border-light transition-all duration-500 ease-out transform-gpu 
+                       rotate-6 -translate-y-7 scale-[0.94] origin-bottom
+                      group-hover:origin-bottom group-hover:w-full group-hover:h-auto group-hover:-translate-y-9 group-hover:mb-70"
             style={{ backgroundColor: '#efefff' }}
           />
 
           <div
-            className="absolute w-[95%] inset-0 rounded-2xl bg-white border border-border-light transition-all duration-500 ease-out transform-gpu 
-                       rotate-[3deg] -translate-y-4 scale-[0.98] origin-bottom
-                       group-hover:rotate-[5deg] group-hover:-translate-y-5 group-hover:translate-x-1"
+            className="absolute inset-0 rounded-2xl bg-white border border-border-light transition-all duration-500 ease-out transform-gpu 
+                       rotate-3 -translate-y-4 scale-[0.98] origin-bottom
+                       group-hover:origin-bottom group-hover:w-full group-hover:h-auto group-hover:-translate-y-5 group-hover:mb-64"
           />
 
           <div
             className="relative z-10 rounded-2xl border border-border-light p-8 transition-all duration-500 ease-out shadow-lg transform-gpu
-                       group-hover:shadow-2xl group-hover:-translate-y-2"
+                       group-hover:shadow-2xl group-hover:-translate-y-2
+                        group-hover:origin-bottom group-hover:h-auto
+                       min-h-[180px] group-hover:min-w-[240px]"
             style={{
               background: 'linear-gradient(135deg, #e1dffd 0%, #ececf1 50%, #efeffc 100%)'
             }}
           >
-            <span className="text-sm font-semibold block mb-6 text-violet-60">
-              {title}
-            </span>
-            <h3 className="text-lg font-semibold mb-3 text-slate-900">
-              {subtitle}
-            </h3>
-            <p className="text-sm leading-6 text-slate-600">
-              {description}
-            </p>
+            <div className="group-hover:-rotate-90 group-hover:origin-center group-hover:w-full group-hover:min-h-[350px] flex flex-col justify-center">
+              <span className="text-sm font-semibold block mb-6 ">
+                {title}
+              </span>
+              <h3 className="text-lg font-semibold mb-3 text-slate-900">
+                {subtitle}
+              </h3>
+              <p className="text-sm leading-6 text-slate-600">
+                {description}
+              </p>
+            </div>
+            </div>
           </div>
-        </button>
+        </div>
       </div>
-    </div>
   );
 }
 
